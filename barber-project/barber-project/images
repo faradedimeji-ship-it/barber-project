@@ -1,0 +1,9 @@
+<img src="https://picsum.photos/300?random=1"
+onclick="openLightbox(this.src)">
+
+<img src="https://picsum.photos/300?random=2"
+onclick="openLightbox(this.src)">
+
+<img src="https://picsum.photos/300?random=3"
+onclick="openLightbox(this.src)">
+
